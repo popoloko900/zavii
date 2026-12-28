@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Світи Завою — Завій та Silent Завій</title>
-<meta name="description" content="Дві українські горор-гри. Дивись трейлери та завантажуй Завій і Silent Завій для Windows.">
+<meta name="description" content="Дві українські горор-гри. Дивись трейлери та завантажуй Завій і Silent Завій для Windows та Android.">
 <meta name="theme-color" content="#0a0b0b">
 <link rel="icon" href="mark.svg">
-<link rel="stylesheet" href="style.css">
-<script defer src="app.js"></script>
+<link rel="stylesheet" href="style.css?v=platforms-1">
+<script defer src="app.js?v=platforms-1"></script>
 </head>
 <body>
 <header>
@@ -19,6 +19,11 @@
 </nav>
 </header>
 <main id="main"></main>
+<dialog id="platforms" aria-labelledby="platform-title" aria-describedby="platform-game">
+<div class="tools"><span id="platform-game"></span><button id="platform-close" type="button" autofocus></button></div>
+<h2 id="platform-title"></h2>
+<div id="platform-list"></div>
+</dialog>
 <dialog id="viewer" aria-labelledby="caption">
 <div class="tools"><span id="caption"></span><button id="close" type="button"></button></div>
 <div id="screen"></div>

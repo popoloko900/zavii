@@ -99,6 +99,22 @@ dialog::backdrop{background:#020306eb;backdrop-filter:blur(9px)}
 #controls:empty{display:none}
 #controls button:first-child{transform:rotate(180deg)}
 #screen{touch-action:pan-y}
+#platforms{width:min(460px,calc(100vw - 28px));max-height:calc(100dvh - 24px);padding:clamp(18px,5vw,32px);border:1px solid rgba(var(--haze),.42);background:radial-gradient(ellipse at 0% 0%,rgba(var(--haze),.12),transparent 70%),#0b0d0e;box-shadow:0 25px 96px #000a;overscroll-behavior:contain}
+#platforms::backdrop{background:#030405c9;backdrop-filter:blur(6px)}
+#platforms .tools{padding:0;margin:-12px -12px 0 0;font-size:12px;letter-spacing:.15em;text-transform:uppercase;color:var(--accent)}
+#platform-close{color:var(--paper)}
+#platform-close:hover{color:var(--accent)}
+#platform-title{font:clamp(23px,6.2vw,32px)/1.25 Spectral,serif}
+#platform-list{display:grid;gap:12px;margin-top:22px}
+.platform{display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:clamp(12px,3vw,19px);padding:17px clamp(12px,3vw,20px);background:#ffffff05;border:1px solid #f8eedc42;transition:background .18s,border-color .18s}
+.download,.platform,#platform-close{-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+.download:active{background:var(--accent)}
+.platform:hover,.platform:active,.platform:focus-visible{background:rgba(var(--haze),.1);border-color:var(--accent)}
+.platform>svg{color:var(--accent)}
+.platform>svg:first-child{width:29px;height:29px}
+.platform strong{display:block;font:22px/1.15 Spectral,serif}
+.platform small{display:block;margin-top:5px;color:#d2cbc2;font-size:clamp(11px,2.8vw,12px)}
+@media(max-height:425px){#platforms{padding:16px 22px}#platform-list{margin-top:12px;gap:8px}.platform{padding-block:9px}#platform-title{font-size:23px}}
 @media(max-width:1000px){.title{font-size:5.3vw}.sub{letter-spacing:.12em}.more,.trailer,.download{font-size:12px;gap:10px}.more,.download{padding:0 16px}.stage{padding-inline:5vw}.stage p{font-size:16px}}
 @media(max-width:900px) and (orientation:portrait), (max-width:650px){
 header{padding:15px 18px}.brand{font-size:14px;gap:7px;letter-spacing:.1em}.brand img{width:28px}nav{gap:20px;font-size:12px}.lang{gap:7px}#audio span{display:none}

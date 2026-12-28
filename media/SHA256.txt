@@ -1,2 +1,4 @@
 61b4d956d4687481587c566b4f37035d2de0645494f80bc28f8c0a30ebc98f4f  Zavii-Ember-Windows-x64.zip
 b858057a4f5d2a8637e1bec6970dbf1a352bbbf1f56a69e09af62beae3601389  Silent-Zavii-0.11-Windows-x64.zip
+fbf8d09bc187af6e6b2c0c1a3f3ff2a3b784ba4177fe8b79101388e9686d5996  Zavii-Android.apk
+4ecb26bca41b7d885b56350cb1ed79eccc0e89723c7249b19eaeb493784f826e  Silent-Zavii-Android.apk
