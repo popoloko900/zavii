@@ -1,0 +1,2 @@
+61b4d956d4687481587c566b4f37035d2de0645494f80bc28f8c0a30ebc98f4f  Zavii-Ember-Windows-x64.zip
+b858057a4f5d2a8637e1bec6970dbf1a352bbbf1f56a69e09af62beae3601389  Silent-Zavii-0.11-Windows-x64.zip
